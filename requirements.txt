@@ -1,0 +1,7 @@
+chromadb
+sentence-transformers
+onnxruntime
+numpy
+scipy
+optimum[onnxruntime]
+transformers
